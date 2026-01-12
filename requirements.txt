@@ -1,0 +1,8 @@
+langchain>=0.1.14
+langgraph>=0.0.30
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+python-dotenv
+tqdm
