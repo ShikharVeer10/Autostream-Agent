@@ -387,5 +387,3 @@ MIT License
 ---
 
 ## 👤 Shikhar Veeramachineni
-
-Built as part of Machine Learning Intern Assignment for ServiceHive
